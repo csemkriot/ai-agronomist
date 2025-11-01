@@ -1,0 +1,8 @@
+{
+  "name": "Sustainable Crop Advisor",
+  "description": "An AI-powered chatbot providing personalized, sustainable, and eco-friendly agricultural advice for farmers and gardeners. Get expert guidance on water conservation, natural pest control, and soil health.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
